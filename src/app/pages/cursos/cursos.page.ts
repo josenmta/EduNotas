@@ -8,6 +8,8 @@ import {
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
 import { add, trash } from 'ionicons/icons';
+import { NetworkBannerComponent } from '../../components/network-banner.component';
+import { OfflineNotesComponent } from '../../components/offline-notes.component';
 
 interface Curso { id: number; sigla: string; nombre: string; estudiantes: number; }
 
@@ -24,7 +26,7 @@ const CURSOS_INICIALES: Curso[] = [
   imports: [
     IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonMenuButton, IonCard, IonCardHeader,
     IonCardTitle, IonCardContent, IonList, IonItem, IonItemSliding, IonItemOptions, IonItemOption,
-    IonLabel, IonIcon, IonRefresher, IonRefresherContent, IonFab, IonFabButton,
+    IonLabel, OfflineNotesComponent, NetworkBannerComponent, IonIcon, IonRefresher, IonRefresherContent, IonFab, IonFabButton,
   ],
 })
 export class CursosPage {
